@@ -1,0 +1,39 @@
+=== GOOGLE PLAY STORE LISTING (READY TO COPY-PASTE) ===
+
+APP NAME (max 30 chars):
+Haryana Salary Tax Calc
+
+SHORT DESCRIPTION (max 80 chars):
+Simple FY 2026-27 income tax & monthly TDS calculator for salaried employees.
+
+CATEGORY:
+Finance
+
+FULL DESCRIPTION:
+Calculate your FY 2026-27 (AY 2027-28) income tax in seconds with a clean, clutter-free interface designed for Haryana salaried employees.
+
+Simply enter your total annual income to instantly view:
+• Total Income Tax Payable
+• Estimated Monthly TDS (Tax Deducted at Source)
+• Clear breakdown of Standard Deduction, Taxable Income, Section 87A Rebate / Marginal Relief, and 4% Health & Education Cess
+
+KEY FEATURES
+• New Tax Regime (Default): Automatically applies ₹75,000 Standard Deduction, ₹0 tax up to ₹12,75,000 gross salary (u/s 87A rebate), and automatic marginal relief.
+• Old Tax Regime Toggle: Automatically applies ₹50,000 Standard Deduction plus an optional field for 80C/HRA/NPS deductions.
+• 100% Offline & Private: No login, no ads, and zero data collection.
+
+OFFICIAL SOURCE OF TAX INFORMATION
+All slab rates, rebates, and cess rules are based on publicly available information from the Income Tax Department, Government of India:
+https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1
+
+DISCLAIMER
+This app is an independent tax calculator tool and is NOT affiliated with, endorsed by, or representing the Government of Haryana, the Government of India, or the Income Tax Department. This app does not file ITR or provide any government service. Please verify final tax figures with official sources or a qualified tax advisor before filing.
+
+=== PLAY CONSOLE FORM ANSWERS ===
+• App Access: All functionality is available without special access (no login needed).
+• Ads: No, my app does not contain ads.
+• Content Rating: Everyone / Rated for 3+.
+• Target Audience: 18 and over.
+• Government Apps Declaration: No (this is an independent calculator, not an official government app).
+• Data Safety: Does your app collect or share any of the required user data types? -> NO.
+• Financial Features Declaration: Select "My app doesn't provide any financial features" (it is a standalone offline calculator only, not a lending/banking/tax-filing service).
